@@ -1,0 +1,14 @@
+# Claude Code internals — don't push these
+backups/
+cache/
+downloads/
+file-history/
+projects/
+todos/
+.last-cleanup
+.last-update-result.json
+.claude.json
+settings.local.json
+
+# Memory has personal info — opt-in manually if you want it
+memory/
